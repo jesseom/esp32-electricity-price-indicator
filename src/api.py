@@ -12,7 +12,6 @@ def get_price():
         data = response.json()
         price = data["hinta"]
         response.close() # Close the response
-        print(price)
         return price
     else:
         response.close()
